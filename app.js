@@ -212,6 +212,64 @@
   }, { passive: true });
   onScroll();
 
+  /* -------------------------------------------------------- glow menu nav */
+  (function () {
+    var menu = $(".glow-menu");
+    if (!menu) return;
+
+    var spotlight = $(".glow-menu__spotlight", menu);
+    var items = $$(".glow-menu__item", menu);
+    if (!spotlight || !items.length) return;
+
+    function moveTo(item) {
+      if (!item) return;
+      var menuRect = menu.getBoundingClientRect();
+      var itemRect = item.getBoundingClientRect();
+      menu.style.setProperty("--glow-x", (itemRect.left - menuRect.left) + "px");
+      menu.style.setProperty("--glow-w", itemRect.width + "px");
+    }
+
+    function activeItem() {
+      return $(".glow-menu__item.is-active", menu) || items[0];
+    }
+
+    items.forEach(function (item) {
+      item.addEventListener("mouseenter", function () {
+        menu.classList.add("is-glowing");
+        moveTo(item);
+      });
+      item.addEventListener("focus", function () {
+        menu.classList.add("is-glowing");
+        moveTo(item);
+      });
+    });
+
+    menu.addEventListener("mouseleave", function () {
+      menu.classList.remove("is-glowing");
+      moveTo(activeItem());
+    });
+    menu.addEventListener("focusout", function () {
+      setTimeout(function () {
+        if (!menu.contains(document.activeElement)) {
+          menu.classList.remove("is-glowing");
+          moveTo(activeItem());
+        }
+      }, 0);
+    });
+
+    // Highlight the item matching the URL hash / current section
+    function updateActiveFromHash() {
+      var hash = (window.location.hash || "#work").slice(1);
+      items.forEach(function (item) {
+        item.classList.toggle("is-active", item.getAttribute("data-section") === hash);
+      });
+      moveTo(activeItem());
+    }
+
+    window.addEventListener("hashchange", updateActiveFromHash);
+    updateActiveFromHash();
+  })();
+
   /* -------------------------------------------------------------- magnets */
   if (finePointer && !prefersReduced) {
     $$(".magnet").forEach(function (el) {
