@@ -87,5 +87,19 @@ window.KRIST_PROJECTS = [
     art: 2,
     colors: ["#2b3bff", "#d9ff43"],
     image: "images/novalang.jpg"
+  },
+  {
+    title: "song-creator",
+    year: "2026",
+    blurb: "A browser beat and song editor: arrange samples on a timeline, play keys and drums, record takes, tweak sounds in Sample Lab, and export your track as a WAV.",
+    tags: ["web", "play"],
+    href: "https://song-creator-krist.vercel.app/",
+    medium: "Music maker · web app",
+    role: "Design & code",
+    stack: "HTML · CSS · Web Audio · JavaScript",
+    status: "live",
+    art: 3,
+    colors: ["#131110", "#ff5b37"],
+    image: "images/song-creator.jpg"
   }
 ];

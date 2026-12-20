@@ -61,6 +61,7 @@ Everything is driven by the array in `projects.js`. Copy a block, change the fie
 - [x] Add "My Web Museum" itself as a third exhibit (so the filters have something to do)
 - [x] Add "Iq-Math" → https://iq-math-krist.vercel.app/ (fourth exhibit — described from the live site, screenshot added)
 - [x] Add "Novalang" → https://novalang-krist.vercel.app/ (fifth exhibit — coding playground, screenshot added)
+- [x] Add "song-creator" → https://song-creator-krist.vercel.app/ (sixth exhibit — beat/song editor, screenshot added)
 - [x] Geometric Rhythm live → https://geometric-rhythm.vercel.app (deployed from the GitHub repo, game served at `/`)
 - [x] Email wired up (assembled in JS, so the address isn't plain text in the HTML)
 - [x] GitHub link → https://github.com/kristb98 (only profile; no repos embedded)
