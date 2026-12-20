@@ -73,5 +73,19 @@ window.KRIST_PROJECTS = [
     art: 5,
     colors: ["#d9ff43", "#131110"],
     image: "images/iq-math.jpg"
+  },
+  {
+    title: "Novalang",
+    year: "2026",
+    blurb: "A browser-based coding playground for NovaLang — a small language with a script editor, live typer, math from arithmetic to calculus, autocorrect, and clickable link functions.",
+    tags: ["web", "play"],
+    href: "https://novalang-krist.vercel.app/",
+    medium: "Coding playground · language tool",
+    role: "Design & code",
+    stack: "HTML · CSS · JavaScript",
+    status: "live",
+    art: 2,
+    colors: ["#2b3bff", "#d9ff43"],
+    image: "images/novalang.jpg"
   }
 ];
