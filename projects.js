@@ -47,20 +47,6 @@ window.KRIST_PROJECTS = [
     image: "images/geometric-rhythm.jpg"
   },
   {
-    title: "My Web Museum",
-    year: "2026",
-    blurb: "This site — a small, dependency-free portfolio built as a museum, with CSS-only cover art, museum wall labels and zero trackers.",
-    tags: ["web", "product"],
-    href: "https://krist-web-museum.vercel.app",
-    medium: "Portfolio · static site",
-    role: "Design & code",
-    stack: "HTML · CSS · vanilla JavaScript",
-    status: "live",
-    art: 6,
-    colors: ["#f4efe4", "#131110"],
-    image: "images/museum.jpg"
-  },
-  {
     title: "Iq-Math",
     year: "2026",
     blurb: "An interactive math playground: factorials, tetration, E=mc² and tesseracts, with daily challenges, boss battles, a mistake journal and nine badges to collect.",
@@ -101,5 +87,19 @@ window.KRIST_PROJECTS = [
     art: 3,
     colors: ["#131110", "#ff5b37"],
     image: "images/song-creator.jpg"
+  },
+  {
+    title: "4D-BOY Studio",
+    year: "2026",
+    blurb: "A Game Boy-style 2D–4D game engine and editor: triggers, AI bots, a chiptune tracker and a headless play tester, with real 4D W-slice collision and rotation.",
+    tags: ["play", "product"],
+    href: "https://4d-game-engine.vercel.app",
+    medium: "Game engine · interactive editor",
+    role: "Engine design & code",
+    stack: "Canvas · Web Audio · vanilla JavaScript",
+    status: "live",
+    art: 5,
+    colors: ["#9ACD32", "#131110"],
+    image: "images/4d-game-engine.jpg"
   }
 ];
