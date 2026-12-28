@@ -75,7 +75,7 @@ window.KRIST_PROJECTS = [
     image: "images/novalang.jpg"
   },
   {
-    title: "song-creator",
+    title: "Song Studio",
     year: "2026",
     blurb: "A browser beat and song editor: arrange samples on a timeline, play keys and drums, record takes, tweak sounds in Sample Lab, and export your track as a WAV.",
     tags: ["web", "play"],
